@@ -63,3 +63,9 @@ p { margin:0; }
 .box ul { margin:0; padding:6px 6px 6px 22px; }
 .box p + ul { padding-top:0; }
 .box li { margin-bottom:2px; }
+
+/* <body class="no-room"> swaps the ad for the no-vacancy notice */
+.no-vacancy { display:none; margin-top:8px; }
+.no-room .no-vacancy { display:block; }
+.no-room .ad { display:none; }
+.no-vacancy .status { color:#c00; }

@@ -6,7 +6,8 @@
 <title>WG Derendingen - Room Available</title>
 <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="no-room">
+<!-- class="no-room" hides the ad; remove it when a room is free -->
 <div class="page">
 
 <header class="masthead">
@@ -26,6 +27,16 @@
   <p class="legend"><i class="uc"></i> = page under construction &middot; Members area: flatmates only, coming soon</p>
 </nav>
 
+<div class="no-vacancy">
+  <p class="box status">NO VACANCY</p>
+  <section class="box welcome">
+    <h2>Sorry, no room available right now</h2>
+    <p>All our rooms are taken at the moment. When one becomes free, the ad will appear right here &mdash; check back later!</p>
+    <p class="sign">&ndash; the flatmates</p>
+  </section>
+</div>
+
+<div class="ad">
 <p class="ticker"><span>*** We are looking for a new flatmate *** Viewings by appointment, just write us *** Photos coming soon, as soon as we find a digital camera ***</span></p>
 
 <div class="cols">
@@ -101,6 +112,7 @@
     <p>Not looking yourself but know someone who is? Send them the address of this page, or print it out and pin it to a notice board.</p>
   </section>
 </aside>
+</div>
 </div>
 
 <footer class="footer">
