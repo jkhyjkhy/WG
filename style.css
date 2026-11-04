@@ -1,0 +1,56 @@
+/* WG Derendingen - Yahoo!-2001 style homepage */
+body { margin:0; padding:8px; color:#000; font:12px/1.4 Verdana,Arial,Tahoma,sans-serif; background:#eaeaea radial-gradient(#bbb 0.6px,transparent 0.7px) 0 0/6px 6px; }
+a { color:#00c; }
+a:visited { color:#551a8b; }
+p { margin:0; }
+
+.page { max-width:760px; margin:0 auto; padding:4px 10px 8px; background:#fff; border:1px solid #999; }
+
+.masthead { padding:12px 0 8px; border-top:1px solid #ccc; }
+.logo a { font:bold 30px/1 Arial,Helvetica,sans-serif; color:#c00; text-decoration:none; letter-spacing:-1px; }
+.logo small { display:block; margin-top:3px; font-size:11px; color:#333; }
+
+.tabs { display:flex; flex-wrap:wrap; gap:1px; margin:0; padding:0; list-style:none; border-bottom:3px solid #369; }
+.tabs a { display:block; padding:3px 6px; font-size:11px; font-weight:bold; color:#036; background:#dde6f2; border:1px solid #369; text-decoration:none; white-space:nowrap; }
+.tabs .current a { color:#fff; background:#369; }
+.tabs small { font-size:10px; font-weight:normal; color:#c00; }
+.legend { padding:2px 4px; font-size:11px; color:#333; background:#f4f4f4; border-bottom:1px solid #ccc; }
+
+/* under-construction marker: striped tape after the link text */
+.uc::after { content:""; display:inline-block; width:14px; height:7px; margin-left:5px; vertical-align:middle; border:1px solid #000; background:repeating-linear-gradient(-45deg,#000 0 3px,#fc0 3px 6px); }
+.legend .uc::after { margin-left:0; }
+
+/* CSS stand-in for <marquee> */
+.ticker { overflow:hidden; white-space:nowrap; margin:8px 0; font-size:11px; background:#ffc; border:1px solid #999; }
+.ticker span { display:inline-block; padding:2px 0 2px 100%; animation:ticker 25s linear -8s infinite; }
+@keyframes ticker { to { transform:translateX(-100%); } }
+
+.cols { display:flex; flex-wrap:wrap; gap:12px; }
+.main { flex:3 1 400px; min-width:0; }
+.side { flex:1 1 180px; }
+
+.box { margin-bottom:10px; border:1px solid #999; }
+.box h2 { margin:0; padding:2px 6px; font-size:11px; background:#dcdcdc; border-bottom:1px solid #999; }
+.box p { padding:6px; }
+.box p + p { padding-top:0; }
+.welcome h2 { color:#fff; background:#369; }
+.sign { text-align:right; font-style:italic; }
+.cheesy { background:#ffc; font-size:11px; }
+.tip { font-size:11px; color:#333; text-align:center; }
+
+.new { font-size:10px; font-weight:bold; color:#c00; animation:blink 1s steps(1) infinite; }
+@keyframes blink { 50% { visibility:hidden; } }
+
+.btn { display:inline-block; margin-top:4px; padding:1px 7px; font-weight:bold; color:#000; background:#ddd; border:2px outset #ddd; text-decoration:none; }
+.btn:visited { color:#000; }
+.btn:active { border-style:inset; }
+
+.footer { margin-top:4px; padding-top:8px; font-size:11px; color:#333; text-align:center; border-top:3px double #999; }
+.footer p { margin-bottom:5px; }
+.counter { padding:2px 2px 2px 5px; font:bold 13px/1 "Courier New",monospace; letter-spacing:3px; color:#fff; background:#000; border:2px inset #999; }
+.badge { display:inline-block; padding:2px 6px; font-size:10px; line-height:1.25; background:#e6e6e6; border:2px outset #ccc; }
+
+@media (prefers-reduced-motion: reduce) {
+  .ticker span { padding-left:6px; animation:none; }
+  .new { animation:none; }
+}
