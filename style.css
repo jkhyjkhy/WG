@@ -54,3 +54,12 @@ p { margin:0; }
   .ticker span { padding-left:6px; animation:none; }
   .new { animation:none; }
 }
+
+/* Room Available: status line, facts tables, lists in boxes */
+.status { padding:4px 6px; font-weight:bold; text-align:center; border:2px solid #c00; }
+.facts { width:100%; border-spacing:1px; background:#ccc; font-size:11px; }
+.facts th, .facts td { padding:2px 5px; text-align:left; vertical-align:top; background:#fff; }
+.facts th { width:36%; background:#f4f4f4; }
+.box ul { margin:0; padding:6px 6px 6px 22px; }
+.box p + ul { padding-top:0; }
+.box li { margin-bottom:2px; }
